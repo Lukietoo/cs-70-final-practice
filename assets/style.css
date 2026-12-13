@@ -80,3 +80,4 @@ td, th { border: 1px solid var(--line); padding: 4px 10px; text-align: center; }
   .tools { margin-left: 0; }
 }
 .stem img, .panel img { display: block; max-width: min(100%, 520px); margin: 10px auto; background: #fff; border-radius: 6px; padding: 4px; }
+pre { background: rgba(127,127,127,.12); padding: 10px 12px; border-radius: 6px; overflow-x: auto; font-size: 14px; }
