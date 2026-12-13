@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS 70 Final Practice</title>
+<meta name="claude:search" content="A study site for a discrete math and probability final. Drill real past quiz and exam questions by topic, reveal a hint, then the official solution, with all math typeset. Also has flip-style flashcards for definitions and formulas.">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button id="menuBtn" class="menu-btn" aria-label="Topics">&#9776;</button>
+  <a class="brand" href="#/">CS 70 Final Practice</a>
+  <nav class="modes">
+    <a id="tabDrill" href="#/drill/priority">Drills</a>
+    <a id="tabCards" href="#/cards/all">Flashcards</a>
+  </nav>
+</header>
+<div class="layout">
+  <aside id="side" class="side"></aside>
+  <main id="main" class="main"></main>
+</div>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/marked.umd.js"></script>
+<script src="assets/bank.js"></script>
+<!-- question data: one file per topic group -->
+<script src="data/topics.js"></script>
+<script src="data/q_counting.js"></script>
+<script src="data/q_probspaces.js"></script>
+<script src="data/q_condprob.js"></script>
+<script src="data/q_independence.js"></script>
+<script src="data/q_inclexcl.js"></script>
+<script src="data/q_rvs.js"></script>
+<script src="data/q_expectation.js"></script>
+<script src="data/q_joint.js"></script>
+<script src="data/q_variance.js"></script>
+<script src="data/q_covariance.js"></script>
+<script src="data/q_concentration.js"></script>
+<script src="data/q_continuous.js"></script>
+<script src="data/q_markov.js"></script>
+<script src="data/q_discrete.js"></script>
+<script src="data/q_synthesis.js"></script>
+<script src="data/flashcards.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
