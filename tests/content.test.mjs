@@ -105,3 +105,9 @@ test("md() restores every math placeholder and leaves no unpaired $", () => {
   } finally { ctx.katex = realKatex; }
   assert.deepEqual(bad, []);
 });
+
+test("every diagram has alt text", () => {
+  const bad = [];
+  for (const [where, text] of fields()) for (const m of text.matchAll(/!\[([^\]]*)\]\(([^)]+)\)/g)) if (!m[1].trim()) bad.push(`${where}: ${m[2]}`);
+  assert.deepEqual(bad, []);
+});
