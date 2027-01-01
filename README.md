@@ -14,3 +14,7 @@ Static study site for the CS 70 final: real past quiz and exam questions by topi
 - `img/` : diagrams cropped from the original exam PDFs.
 
 Questions and solutions are transcribed from CS 70 Fa26 quizzes, the Fa26 mock final, and past finals (Sp23-Fa25). Hints are original.
+
+## Tests
+
+`node --test tests/*.test.mjs` (Node 18+, nothing to install). It loads the scripts in `index.html` order into one shared scope like a browser does, then checks that every question and card points at a real topic, every question has a stem and solution, every referenced image exists, every `$...$` snippet compiles in the vendored KaTeX (strictly, so a typo fails instead of showing red on the page), and no `$` is left unpaired. GitHub Actions runs it on every push and pull request.
